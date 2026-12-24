@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="220" viewBox="0 0 850 220" role="img" aria-label="Thiago Macedo — Applied AI and Machine Learning Engineer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glow1-dark" cx="84%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2-dark" cx="68%" cy="85%" r="36%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-dark" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.35"/>
+    </pattern>
+    <clipPath id="clip-dark">
+      <rect x="0.5" y="0.5" width="849" height="219" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-dark)">
+    <rect x="0" y="0" width="850" height="220" fill="url(#bg-dark)"/>
+    <rect x="0" y="0" width="850" height="220" fill="url(#dots-dark)"/>
+    <rect x="0" y="0" width="850" height="220" fill="url(#glow1-dark)"/>
+    <rect x="0" y="0" width="850" height="220" fill="url(#glow2-dark)"/>
+
+    <!-- Top accent hairline -->
+    <rect x="0" y="0" width="850" height="2.5" fill="#38BDF8" fill-opacity="0.75"/>
+
+    <!-- Left Content -->
+    <circle cx="42" cy="40" r="4" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="55" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#38BDF8">APPLIED AI &amp; MACHINE LEARNING ENGINEER  ·  SÃO PAULO, BRAZIL</text>
+
+    <text x="36" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">Thiago Macedo</text>
+
+    <text x="36" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94A3B8">Building production AI systems, agentic platforms, and ML backends</text>
+    <text x="36" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94A3B8">at BTG Pactual — grounded in first-principles machine learning.</text>
+
+    <!-- Focus Pills -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500">
+      <rect x="36" y="168" width="122" height="26" rx="6" fill="#0F1E36" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="97" y="185" text-anchor="middle" fill="#BAE6FD">Agentic Systems</text>
+
+      <rect x="167" y="168" width="132" height="26" rx="6" fill="#0F1E36" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="233" y="185" text-anchor="middle" fill="#BAE6FD">Google A2A &amp; MCP</text>
+
+      <rect x="308" y="168" width="112" height="26" rx="6" fill="#0F1E36" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="364" y="185" text-anchor="middle" fill="#BAE6FD">AWS &amp; FastAPI</text>
+
+      <rect x="429" y="168" width="136" height="26" rx="6" fill="#0F1E36" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="497" y="185" text-anchor="middle" fill="#BAE6FD">First-Principles ML</text>
+    </g>
+
+    <!-- Right Abstract Multi-Agent Topology Visual -->
+    <g transform="translate(592, 28)">
+      <!-- Subtle panel frame -->
+      <rect x="0" y="0" width="224" height="164" rx="12" fill="#111C31" fill-opacity="0.72" stroke="#1E293B" stroke-width="1"/>
+      <text x="14" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#64748B">AGENT TOPOLOGY</text>
+      <circle cx="206" cy="16" r="3" fill="#38BDF8" fill-opacity="0.8"/>
+
+      <!-- Connecting edges -->
+      <g stroke="#38BDF8" stroke-width="1.25" stroke-opacity="0.45" fill="none">
+        <line x1="112" y1="86" x2="46" y2="52"/>
+        <line x1="112" y1="86" x2="178" y2="52"/>
+        <line x1="112" y1="86" x2="46" y2="128"/>
+        <line x1="112" y1="86" x2="178" y2="128"/>
+        <line x1="46" y1="52" x2="178" y2="52" stroke-dasharray="3 4" stroke-opacity="0.3"/>
+        <line x1="46" y1="128" x2="178" y2="128" stroke-dasharray="3 4" stroke-opacity="0.3"/>
+      </g>
+
+      <!-- Satellite nodes -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" text-anchor="middle">
+        <!-- Top Left: A2A -->
+        <rect x="20" y="38" width="52" height="26" rx="6" fill="#0F1B33" stroke="#1E293B" stroke-width="1"/>
+        <text x="46" y="55" fill="#F8FAFC">A2A</text>
+
+        <!-- Top Right: MCP -->
+        <rect x="152" y="38" width="52" height="26" rx="6" fill="#0F1B33" stroke="#1E293B" stroke-width="1"/>
+        <text x="178" y="55" fill="#F8FAFC">MCP</text>
+
+        <!-- Bottom Left: SSE -->
+        <rect x="20" y="114" width="52" height="26" rx="6" fill="#0F1B33" stroke="#1E293B" stroke-width="1"/>
+        <text x="46" y="131" fill="#F8FAFC">SSE</text>
+
+        <!-- Bottom Right: HITL -->
+        <rect x="152" y="114" width="52" height="26" rx="6" fill="#0F1B33" stroke="#1E293B" stroke-width="1"/>
+        <text x="178" y="131" fill="#F8FAFC">HITL</text>
+
+        <!-- Central Hub: Core -->
+        <circle cx="112" cy="86" r="24" fill="#0E1A30" stroke="#38BDF8" stroke-width="1.6"/>
+        <circle cx="112" cy="86" r="29" fill="none" stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.35" stroke-dasharray="3 3"/>
+        <text x="112" y="84" font-size="9" fill="#38BDF8">CORE</text>
+        <text x="112" y="95" font-size="8" fill="#94A3B8">LOOP</text>
+      </g>
+
+      <!-- Bottom status caption -->
+      <text x="112" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="8.8" fill="#64748B">stateless · typed events · multi-llm</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="849" height="219" rx="14" fill="none" stroke="#1E293B" stroke-width="1"/>
+</svg>
